@@ -92,7 +92,7 @@ Registered bounty campaign list
 * Sum of earned tokens or stakes (for each registered campaign)
 
 Bounty campaign list
-* Status (active - allowed registration and report; open - allowed only view; closed)
+* Status (active - allowed registration and report; open - allowed only view; closed - blocked all)
 * View campaign details  (link to bounty campaign)
 
 # Bounty registration and report section “/bounty-campaign/:id/:slug”
