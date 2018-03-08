@@ -38,7 +38,7 @@ Left sidebar (profile)
 * Amount of reward (tokens or stakes), depends on bounty campaign
 Exams list
 * Grouped by exam
-* Percentage score (correct answer s/ total amount of questions), very bad < 50% , good < 90%, excellent > 90%;
+* Percentage score (correct answers / total amount of questions), very bad < 50% , good < 90%, excellent > 90%;
 
 # Community section “/”
 
@@ -59,7 +59,6 @@ Left sidebar (statistics)
 Right sidebar (users)
 * Users list, order by last seen time
 	
-
 # Post details section “/post/: slug”
 
 * Post description with (post image, post title, post description, author avatar, author nickname,
