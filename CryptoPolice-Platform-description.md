@@ -27,12 +27,12 @@ Left sidebar (profile)
 
 * “Change profile settings” -> Button to profile
 
-# My Bounty Reports	
+My Bounty Reports	
 * View report details (link to report description)
 * Report status (disapproved, pending, approved)
 * Amount of reward (tokens or stakes), depends on bounty campaign
 
-# Registered bounty campaign list
+Registered bounty campaign list
 * View campaign details (link to bounty campaign)
 * Sum of earned tokens or stakes (for each registered campaign)
 * Amount of reward (tokens or stakes), depends on bounty campaign
