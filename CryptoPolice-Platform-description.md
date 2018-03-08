@@ -36,6 +36,7 @@ Registered bounty campaign list
 * View campaign details (link to bounty campaign)
 * Sum of earned tokens or stakes (for each registered campaign)
 * Amount of reward (tokens or stakes), depends on bounty campaign
+
 Exams list
 * Grouped by exam
 * Percentage score (correct answers / total amount of questions), very bad < 50% , good < 90%, excellent > 90%;
