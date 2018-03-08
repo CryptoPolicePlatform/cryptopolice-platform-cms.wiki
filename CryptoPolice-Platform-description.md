@@ -23,8 +23,8 @@ Left sidebar (profile)
 * Users comments (number of users comments)
 
 # Dashboard section “/dashboard” 
-* Same as profile section, but without profile forms, excluding avatar.
 
+* Same as profile section, but without profile forms, excluding avatar.
 * “Change profile settings” -> Button to profile
 
 My Bounty Reports	
@@ -91,9 +91,9 @@ Registered bounty campaign list
 * Sum of earned tokens or stakes (for each registered campaign)
 
 Bounty campaign list
-* Status (active, open, closed)
+* Status (active - allowed registration and report; open - allowed only view; closed)
 * View campaign details  (link to bounty campaign)
-		
+
 # Bounty registration and report section “/bounty-campaign/:id/:slug”
 
 * Filter (pending, approved, disapproved, my reports (users reports))
