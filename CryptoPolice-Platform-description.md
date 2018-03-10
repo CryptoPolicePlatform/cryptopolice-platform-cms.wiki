@@ -15,9 +15,9 @@
 ### Left sidebar (profile)
 * Users details (avatar, email address, joined, last seen date time and activity score)
 * Activity score, formula: ( (users posts * 5) + user comments ) / 100
-* "Viewed training" viewed training/total number of training;
+* "Viewed trainings" viewed trainings/total number of trainings;
 * "Exam attempts" number of the examination attempts 
-Left sidebar (statistics)
+### Left sidebar (statistics)
 * Approved and disapproved bounty campaign reports
 * Approved and disapproved bounty campaign registrations
 * Users posts (number of users posts)
